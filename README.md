@@ -23,6 +23,7 @@ A list of best resources covering broad topics including Python, Data Engineerin
 - [Draw DL architectures](https://github.com/negrinho/sane_tikz)
 - [Diagram as Code for prototyping cloud system architectures](https://github.com/mingrammer/diagrams)
 - [Embed HTML version of Jupyter notebooks in Jekyll](https://twitter.com/HamelHusain/status/1218973946797682688)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Tool Builder
 - [Streamlitopedia](https://pmbaumgartner.github.io/streamlitopedia/front/introduction.html)
